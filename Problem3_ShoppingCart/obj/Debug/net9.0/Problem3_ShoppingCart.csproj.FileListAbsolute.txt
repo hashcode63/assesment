@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\bin\Debug\net9.0\Problem3_ShoppingCart.exe
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\bin\Debug\net9.0\Problem3_ShoppingCart.deps.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\bin\Debug\net9.0\Problem3_ShoppingCart.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\bin\Debug\net9.0\Problem3_ShoppingCart.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\bin\Debug\net9.0\Problem3_ShoppingCart.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\refint\Problem3_ShoppingCart.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\Problem3_ShoppingCart.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem3_ShoppingCart\obj\Debug\net9.0\ref\Problem3_ShoppingCart.dll

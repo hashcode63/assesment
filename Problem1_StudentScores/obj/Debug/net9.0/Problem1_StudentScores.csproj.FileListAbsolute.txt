@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\bin\Debug\net9.0\Problem1_StudentScores.exe
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\bin\Debug\net9.0\Problem1_StudentScores.deps.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\bin\Debug\net9.0\Problem1_StudentScores.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\bin\Debug\net9.0\Problem1_StudentScores.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\bin\Debug\net9.0\Problem1_StudentScores.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\refint\Problem1_StudentScores.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\Problem1_StudentScores.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem1_StudentScores\obj\Debug\net9.0\ref\Problem1_StudentScores.dll

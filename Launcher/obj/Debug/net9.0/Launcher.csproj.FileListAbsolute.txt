@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\bin\Debug\net9.0\Launcher.exe
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\bin\Debug\net9.0\Launcher.deps.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\bin\Debug\net9.0\Launcher.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\bin\Debug\net9.0\Launcher.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\bin\Debug\net9.0\Launcher.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\refint\Launcher.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\Launcher.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Launcher\obj\Debug\net9.0\ref\Launcher.dll

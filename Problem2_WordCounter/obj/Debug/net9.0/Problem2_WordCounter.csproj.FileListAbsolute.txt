@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\bin\Debug\net9.0\Problem2_WordCounter.exe
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\bin\Debug\net9.0\Problem2_WordCounter.deps.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\bin\Debug\net9.0\Problem2_WordCounter.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\bin\Debug\net9.0\Problem2_WordCounter.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\bin\Debug\net9.0\Problem2_WordCounter.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\refint\Problem2_WordCounter.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\Problem2_WordCounter.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\assessment\Problem2_WordCounter\obj\Debug\net9.0\ref\Problem2_WordCounter.dll
